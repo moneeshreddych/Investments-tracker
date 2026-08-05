@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Finance" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- iOS Font Feel -->
+        <item name="android:fontFamily">sans-serif</item>
+
+        <!-- System Bar Styling -->
+        <item name="android:statusBarColor">@color/ios_system_background</item>
+        <item name="android:navigationBarColor">@color/ios_system_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Surface Colors -->
+        <item name="android:colorBackground">@color/ios_system_background</item>
+
+        <!-- Primary Action -->
+        <item name="colorPrimary">@color/ios_blue</item>
+        <item name="colorAccent">@color/ios_blue</item>
+
+        <!-- Smooth Transitions -->
+        <item name="android:windowActivityTransitions">true</item>
+    </style>
+</resources>

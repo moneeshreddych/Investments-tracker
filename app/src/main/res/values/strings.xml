@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">finance</string>
+    <string name="default_web_client_id">504878900327-sv6tvkcpo1i9geh54ur9l5qsqauleho1.apps.googleusercontent.com</string>
+    <string name="refresh">Refresh</string>
+    <string name="digital_gold">Digital Gold</string>
+    <string name="recent_transactions">RECENT TRANSACTIONS</string>
+    <string name="total_value">TOTAL VALUE</string>
+    <string name="price_trend">PRICE TREND</string>
+    <string name="market_buy">Market Buy</string>
+    <string name="market_sell">Market Sell</string>
+    <string name="no_activity_yet">No Activity Yet</string>
+    <string name="no_holdings">No holdings</string>
+    <string name="sell_price_unavailable">Sell price unavailable</string>
+    <string name="fetching_live_price">Fetching live sell price...</string>
+    <string name="refreshing_live_price">Refreshing live sell price...</string>
+    <string name="start_investing_gold">Start Investing in Gold</string>
+    <string name="retry">Retry</string>
+</resources>

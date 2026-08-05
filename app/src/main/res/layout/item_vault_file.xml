@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="72dp"
+    android:background="@drawable/bg_transaction_item"
+    android:padding="12dp">
+
+    <ImageView
+        android:id="@+id/vaultFileIcon"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:contentDescription="@null"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/vaultFileTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/ink"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/vaultFileDelete"
+        app:layout_constraintStart_toEndOf="@id/vaultFileIcon"
+        app:layout_constraintTop_toTopOf="@id/vaultFileIcon" />
+
+    <TextView
+        android:id="@+id/vaultFileSubtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/muted"
+        android:textSize="13sp"
+        app:layout_constraintBottom_toBottomOf="@id/vaultFileIcon"
+        app:layout_constraintEnd_toStartOf="@id/vaultFileDelete"
+        app:layout_constraintStart_toStartOf="@id/vaultFileTitle"
+        app:layout_constraintTop_toBottomOf="@id/vaultFileTitle" />
+
+    <ImageButton
+        android:id="@+id/vaultFileDelete"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Delete vault file"
+        android:src="@android:drawable/ic_menu_delete"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
